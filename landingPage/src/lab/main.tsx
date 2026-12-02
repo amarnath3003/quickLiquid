@@ -9,6 +9,7 @@ import {
   type KeyboardEvent as ReactKeyboardEvent,
 } from 'react';
 import { createRoot } from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import {
   DEFAULT_CONFIG,
   LiquidPopover,
@@ -562,4 +563,9 @@ ${Object.entries(declaration).map(([key, value]) => `  ${key}: ${JSON.stringify(
   );
 }
 
-createRoot(document.getElementById('root')!).render(<StrictMode><Lab /></StrictMode>);
+createRoot(document.getElementById('root')!).render(
+  <StrictMode>
+    <Lab />
+    <Analytics />
+  </StrictMode>
+);
