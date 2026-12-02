@@ -29,6 +29,7 @@ const DESTINATIONS = [
   { href: '/playground/', title: 'Playground', keywords: 'workspace tune scene presets copy settings animations' },
   { href: '/playground/#animations', title: 'Liquid Animations Studio', keywords: 'ripple switch popover modal spring interactive' },
   { href: '/docs/', title: 'API reference', keywords: 'docs configuration React manual' },
+  { href: '/blog/', title: 'Blog', keywords: 'articles tutorials guides browsers performance' },
   { href: '/#install', title: 'Install QuickLiquid', keywords: 'npm pnpm yarn bun quickstart' },
 ];
 

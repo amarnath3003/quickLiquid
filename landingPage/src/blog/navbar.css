@@ -1,0 +1,46 @@
+.ql-navbar {
+  width: fit-content;
+  max-width: 100%;
+  border-radius: 22px;
+  color: #fff;
+}
+
+.ql-navbar nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.4rem;
+}
+
+.ql-navbar a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.85rem;
+  border-radius: 0.85rem;
+  background: rgb(12 16 30 / 68%);
+  color: #fff;
+  text-decoration: none;
+}
+
+.ql-navbar a:hover,
+.ql-navbar a:focus-visible {
+  background: #202643;
+}
+
+.ql-navbar a:focus-visible {
+  outline: 2px solid #c5e8ff;
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .ql-navbar nav {
+    gap: 0.2rem;
+    padding: 0.3rem;
+  }
+
+  .ql-navbar a {
+    padding-inline: 0.53rem;
+    font-size: 0.87rem;
+  }
+}

@@ -144,6 +144,7 @@ export function SiteShell({ page, skipTo, children }: { page: Page; skipTo: stri
               >
                 Install
               </a>
+              <a href="/blog/">Blog</a>
             </nav>
             <div className="site-header__actions">
               <CommandMenu />
@@ -165,6 +166,7 @@ export function SiteShell({ page, skipTo, children }: { page: Page; skipTo: stri
         <nav aria-label="Footer navigation">
           <a href="/playground/">Playground</a>
           <a href="/docs/">Docs</a>
+          <a href="/blog/">Blog</a>
           <a href="https://www.npmjs.com/package/quick-liquid">npm</a>
           <a href={GITHUB}>GitHub</a>
         </nav>
