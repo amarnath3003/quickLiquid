@@ -41,6 +41,7 @@ function layout({ title, description, path, article, body, script }) {
   <title>${escape(title)} | QuickLiquid</title>
   <meta name="description" content="${escape(description)}">
   <link rel="canonical" href="${canonical}">
+  <link rel="describedby" href="/llms.txt" type="text/plain">
   <link rel="icon" href="/glass-mark.svg" type="image/svg+xml">
   <meta name="theme-color" content="#f8f9fc">
   <script>${read('../src/blog/theme.js')}</script>

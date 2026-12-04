@@ -1,0 +1,37 @@
+# QuickLiquid
+
+> QuickLiquid is an MIT-licensed Liquid Glass UI library for React and vanilla JavaScript. It provides SVG refraction, chromatic dispersion, optical magnification, and spring-driven motion for web interfaces. The npm package is named `quick-liquid`.
+
+Install with `npm install quick-liquid`. Import `LiquidGlass` from `quick-liquid/react` for React, or `LiquidGlassEngine` from `quick-liquid` for direct DOM integration. The core engine has zero runtime dependencies.
+
+Live SVG backdrop refraction is supported in Chromium. Safari and Firefox use a CSS frost and lighting fallback for live backdrops. In React, `opticalSource` lets you explicitly supply a scene for direct SVG filtering.
+
+## Getting started
+
+- [QuickLiquid homepage](https://quickliquid.vercel.app/)
+- [Interactive Liquid Glass playground](https://quickliquid.vercel.app/playground/)
+- [Configuration, React, and animation API reference](https://quickliquid.vercel.app/docs/)
+- [Package README in Markdown](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/packages/quick-liquid/README.md)
+- [Published quick-liquid package metadata from npm](https://registry.npmjs.org/quick-liquid/latest)
+- [GitHub repository](https://github.com/amarnath3003/quickLiquid)
+
+## Examples and browser behavior
+
+- [Build a Liquid Glass navbar in React](https://quickliquid.vercel.app/blog/liquid-glass-navbar-react/)
+- [Add Liquid Glass with vanilla JavaScript](https://quickliquid.vercel.app/blog/liquid-glass-vanilla-javascript/)
+- [Liquid Glass in Chrome, Safari, and Firefox](https://quickliquid.vercel.app/blog/liquid-glass-browser-support/)
+- [Refract a React scene with opticalSource](https://quickliquid.vercel.app/blog/optical-source-react/)
+- [Liquid Glass vs. CSS glassmorphism](https://quickliquid.vercel.app/blog/liquid-glass-vs-glassmorphism/)
+- [How QuickLiquid shares displacement maps](https://quickliquid.vercel.app/blog/liquid-glass-displacement-map-cache/)
+
+## Coding agents
+
+- [QuickLiquid integration skill in Markdown](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/skills/quick-liquid/SKILL.md)
+- [Skill listing and installation](https://skills.sh/amarnath3003/quickliquid/quick-liquid)
+
+## Optional
+
+- [All tutorials and engineering articles](https://quickliquid.vercel.app/blog/)
+- [Refraction and optical model in Markdown](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/packages/quick-liquid/PHYSICS.md)
+- [Rendering and performance notes in Markdown](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/packages/quick-liquid/OPTIMIZATION.md)
+- [MIT license](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/LICENSE)
