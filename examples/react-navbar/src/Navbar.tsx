@@ -2,9 +2,9 @@ import { LiquidGlass } from 'quick-liquid/react';
 import './navbar.css';
 
 const links = [
-  { href: '/#components', label: 'Components' },
-  { href: '/playground/', label: 'Playground' },
-  { href: '/docs/', label: 'Docs' },
+  { href: 'https://quickliquid.vercel.app/#components', label: 'Components' },
+  { href: 'https://quickliquid.vercel.app/playground/', label: 'Playground' },
+  { href: 'https://quickliquid.vercel.app/docs/', label: 'Docs' },
 ];
 
 export function Navbar() {

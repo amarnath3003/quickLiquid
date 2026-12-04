@@ -19,6 +19,7 @@ const groups = [
   { id: 'optics', label: 'Optics and performance', filter: 'Optics & performance', featured: 'svg-displacement-liquid-glass' },
 ];
 const exampleFiles = ['Navbar.tsx', 'navbar.css'];
+const readExample = (file) => read(`../../examples/react-navbar/src/${file}`);
 
 function layout({ title, description, path, article, body, script }) {
   const canonical = origin + path;
@@ -42,6 +43,7 @@ function layout({ title, description, path, article, body, script }) {
   <meta name="description" content="${escape(description)}">
   <link rel="canonical" href="${canonical}">
   <link rel="describedby" href="/llms.txt" type="text/plain">
+  ${article ? `<link rel="alternate" href="${path}index.md" type="text/markdown">` : ''}
   <link rel="icon" href="/glass-mark.svg" type="image/svg+xml">
   <meta name="theme-color" content="#f8f9fc">
   <script>${read('../src/blog/theme.js')}</script>
@@ -160,12 +162,7 @@ function blogArticle(article, articles, script) {
   const related = articles.filter((other) => other.group === article.group && other !== article).slice(0, 3);
   const featured = article === articles[0];
   const group = groups.find(({ label }) => label === article.group);
-  let content = read(`articles/${article.slug}.md`);
-  if (featured) {
-    content = content.replace('{{navbar-tsx}}', () => read('../src/blog/Navbar.tsx').trim())
-      .replace('{{navbar-css}}', () => read('../src/blog/navbar.css').trim());
-  }
-  const { html, headings } = renderArticle(content);
+  const { html, headings } = renderArticle(article.content);
 
   return layout({
     ...article,
@@ -202,7 +199,12 @@ function blogArticle(article, articles, script) {
 }
 
 function blogRoutes(script) {
-  const articles = JSON.parse(read('articles.json'));
+  const articles = JSON.parse(read('articles.json')).map((article) => ({
+    ...article,
+    content: read(`articles/${article.slug}.md`)
+      .replace('{{navbar-tsx}}', () => readExample('Navbar.tsx').trim())
+      .replace('{{navbar-css}}', () => readExample('navbar.css').trim()),
+  }));
   const pages = new Map([
     ['/blog/', blogIndex(articles, script)],
     ...articles.map((article) => [articlePath(article), blogArticle(article, articles, script)]),
@@ -215,8 +217,9 @@ ${paths.map((path) => `  <url><loc>${origin}${path}</loc></url>`).join('\n')}
 
   return new Map([
     ...pages,
+    ...articles.map((article) => [`${articlePath(article)}index.md`, `# ${article.title}\n\n${article.content}`]),
     ['/sitemap.xml', sitemap],
-    ...exampleFiles.map((file) => [`/blog/examples/react-navbar/${file}`, read(`../src/blog/${file}`)]),
+    ...exampleFiles.map((file) => [`/blog/examples/react-navbar/${file}`, readExample(file)]),
     ...Object.entries(fonts).map(([file, source]) => [`/blog/fonts/${file}`, readFileSync(require.resolve(source))]),
   ]);
 }
@@ -237,8 +240,8 @@ export function quickLiquidBlog() {
             response.setHeader('Content-Type', 'text/html; charset=utf-8');
             return response.end(await server.transformIndexHtml(route, content));
           }
-          const type = route === '/sitemap.xml' ? 'application/xml' : route.endsWith('.woff2') ? 'font/woff2' : 'text/plain; charset=utf-8';
-          response.setHeader('Content-Type', type);
+          const types = { xml: 'application/xml', woff2: 'font/woff2', md: 'text/markdown; charset=utf-8' };
+          response.setHeader('Content-Type', types[route.split('.').pop()] ?? 'text/plain; charset=utf-8');
           response.end(content);
         } catch (error) {
           next(error);

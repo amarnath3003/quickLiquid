@@ -23,6 +23,8 @@
   &middot;
   <a href="https://quickliquid.vercel.app/docs/"><b>API Docs</b></a>
   &middot;
+  <a href="https://stackblitz.com/github/amarnath3003/quickLiquid/tree/master/examples/react-navbar?file=src%2FNavbar.tsx"><b>Editable React Demo</b></a>
+  &middot;
   <a href="https://skills.sh/amarnath3003/quickliquid/quick-liquid"><b>Agent Skill</b></a>
   &middot;
   <a href="packages/quick-liquid/PHYSICS.md"><b>Physics Notes</b></a>

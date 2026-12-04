@@ -1,5 +1,7 @@
 A Liquid Glass navbar is easiest to read when the optical effects live on the shell and the links keep a stable surface behind the text. This example uses the React wrapper from **QuickLiquid 0.2.0** with a thin material and a visible but restrained rim.
 
+[Open the editable navbar in StackBlitz](https://stackblitz.com/github/amarnath3003/quickLiquid/tree/master/examples/react-navbar?file=src%2FNavbar.tsx) and change `refractionStrength` in `src/Navbar.tsx` to see the effect on the striped background.
+
 ## Run the example in a fresh project
 
 ```sh

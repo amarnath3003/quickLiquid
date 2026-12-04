@@ -11,15 +11,16 @@ Live SVG backdrop refraction is supported in Chromium. Safari and Firefox use a 
 - [QuickLiquid homepage](https://quickliquid.vercel.app/)
 - [Interactive Liquid Glass playground](https://quickliquid.vercel.app/playground/)
 - [Configuration, React, and animation API reference](https://quickliquid.vercel.app/docs/)
+- [React and vanilla JavaScript quickstart in Markdown](https://quickliquid.vercel.app/docs/index.md)
 - [Package README in Markdown](https://raw.githubusercontent.com/amarnath3003/quickLiquid/master/packages/quick-liquid/README.md)
 - [Published quick-liquid package metadata from npm](https://registry.npmjs.org/quick-liquid/latest)
 - [GitHub repository](https://github.com/amarnath3003/quickLiquid)
 
 ## Examples and browser behavior
 
-- [Build a Liquid Glass navbar in React](https://quickliquid.vercel.app/blog/liquid-glass-navbar-react/)
-- [Add Liquid Glass with vanilla JavaScript](https://quickliquid.vercel.app/blog/liquid-glass-vanilla-javascript/)
-- [Liquid Glass in Chrome, Safari, and Firefox](https://quickliquid.vercel.app/blog/liquid-glass-browser-support/)
+- [Build a Liquid Glass navbar in React](https://quickliquid.vercel.app/blog/liquid-glass-navbar-react/index.md)
+- [Add Liquid Glass with vanilla JavaScript](https://quickliquid.vercel.app/blog/liquid-glass-vanilla-javascript/index.md)
+- [Liquid Glass in Chrome, Safari, and Firefox](https://quickliquid.vercel.app/blog/liquid-glass-browser-support/index.md)
 - [Refract a React scene with opticalSource](https://quickliquid.vercel.app/blog/optical-source-react/)
 - [Liquid Glass vs. CSS glassmorphism](https://quickliquid.vercel.app/blog/liquid-glass-vs-glassmorphism/)
 - [How QuickLiquid shares displacement maps](https://quickliquid.vercel.app/blog/liquid-glass-displacement-map-cache/)
