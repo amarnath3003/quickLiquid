@@ -344,6 +344,19 @@ button { font: inherit; }
 .blog-demo-stage > nav a { color: white; padding-inline: 0.35rem; }
 .blog-demo figcaption { margin: 0.4rem 0 0; color: var(--blog-muted); font-size: 0.82rem; }
 
+.blog-demo-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  margin-top: 0.55rem;
+  color: var(--blog-ink);
+  font-size: 0.88rem;
+}
+
+.blog-demo-controls input { flex: 1 1 8rem; min-width: 6rem; accent-color: var(--blog-accent); }
+.blog-demo-controls output { min-width: 2ch; text-align: end; font-variant-numeric: tabular-nums; }
+
 .blog-footer {
   display: flex;
   align-items: center;

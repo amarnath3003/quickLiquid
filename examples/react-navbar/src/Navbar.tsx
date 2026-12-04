@@ -7,7 +7,7 @@ const links = [
   { href: 'https://quickliquid.vercel.app/docs/', label: 'Docs' },
 ];
 
-export function Navbar() {
+export function Navbar({ refractionStrength = 20 }: { refractionStrength?: number } = {}) {
   return (
     <LiquidGlass
       className="ql-navbar"
@@ -16,7 +16,7 @@ export function Navbar() {
         appearance: 'dark',
         borderRadius: 22,
         bezelWidth: 18,
-        refractionStrength: 20,
+        refractionStrength,
         chromaticAberration: 0.16,
         refractionMode: 'auto',
       }}

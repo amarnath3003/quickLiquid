@@ -183,9 +183,9 @@ function blogArticle(article, articles, script) {
             <ul>${headings.map(({ id, title }) => `<li><a href="#${id}">${escape(title)}</a></li>`).join('')}</ul>
           </nav>` : ''}
           <div class="blog-article-body">
-            ${featured ? `<figure class="blog-demo"><div class="blog-demo-stage" data-navbar-demo>
+            ${featured ? `<figure class="blog-demo"><div data-navbar-demo><div class="blog-demo-stage">
               <nav aria-label="Example navigation"><a href="/#components">Components</a><a href="/playground/">Playground</a><a href="/docs/">Docs</a></nav>
-            </div><figcaption>Live React navbar over the playground coast image.</figcaption></figure>` : ''}
+            </div></div><figcaption>Live React navbar over the playground coast image.</figcaption></figure>` : ''}
             <div class="blog-prose">${html}</div>
           </div>
         </div>
